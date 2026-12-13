@@ -1,0 +1,73 @@
+operation,op,site,TR_h,hs_limit_m,month,p_window,mean_wait_h
+Pull-in (Off Sinclair's Bay),pull_in,north,48,1.120,Jan,0.031,832.120
+Pull-in (Off Sinclair's Bay),pull_in,north,48,1.120,Feb,0.042,583.164
+Pull-in (Off Sinclair's Bay),pull_in,north,48,1.120,Mar,0.052,434.368
+Pull-in (Off Sinclair's Bay),pull_in,north,48,1.120,Apr,0.129,206.543
+Pull-in (Off Sinclair's Bay),pull_in,north,48,1.120,May,0.268,100.699
+Pull-in (Off Sinclair's Bay),pull_in,north,48,1.120,Jun,0.351,64.925
+Pull-in (Off Sinclair's Bay),pull_in,north,48,1.120,Jul,0.440,40.099
+Pull-in (Off Sinclair's Bay),pull_in,north,48,1.120,Aug,0.351,83.749
+Pull-in (Off Sinclair's Bay),pull_in,north,48,1.120,Sep,0.188,330.281
+Pull-in (Off Sinclair's Bay),pull_in,north,48,1.120,Oct,0.037,898.323
+Pull-in (Off Sinclair's Bay),pull_in,north,48,1.120,Nov,0.024,879.604
+Pull-in (Off Sinclair's Bay),pull_in,north,48,1.120,Dec,0.044,856.727
+Lay (12 h leg) (Off Sinclair's Bay),lay_leg,north,24,1.770,Jan,0.279,84.948
+Lay (12 h leg) (Off Sinclair's Bay),lay_leg,north,24,1.770,Feb,0.279,62.641
+Lay (12 h leg) (Off Sinclair's Bay),lay_leg,north,24,1.770,Mar,0.406,35.975
+Lay (12 h leg) (Off Sinclair's Bay),lay_leg,north,24,1.770,Apr,0.595,18.964
+Lay (12 h leg) (Off Sinclair's Bay),lay_leg,north,24,1.770,May,0.779,7.538
+Lay (12 h leg) (Off Sinclair's Bay),lay_leg,north,24,1.770,Jun,0.828,4.725
+Lay (12 h leg) (Off Sinclair's Bay),lay_leg,north,24,1.770,Jul,0.911,2.238
+Lay (12 h leg) (Off Sinclair's Bay),lay_leg,north,24,1.770,Aug,0.829,4.693
+Lay (12 h leg) (Off Sinclair's Bay),lay_leg,north,24,1.770,Sep,0.623,18.737
+Lay (12 h leg) (Off Sinclair's Bay),lay_leg,north,24,1.770,Oct,0.356,45.716
+Lay (12 h leg) (Off Sinclair's Bay),lay_leg,north,24,1.770,Nov,0.277,77.017
+Lay (12 h leg) (Off Sinclair's Bay),lay_leg,north,24,1.770,Dec,0.265,84.591
+Lay (12 h leg) (Outer Moray Firth),lay_leg,mid,24,1.770,Jan,0.364,57.189
+Lay (12 h leg) (Outer Moray Firth),lay_leg,mid,24,1.770,Feb,0.353,45.817
+Lay (12 h leg) (Outer Moray Firth),lay_leg,mid,24,1.770,Mar,0.501,26.207
+Lay (12 h leg) (Outer Moray Firth),lay_leg,mid,24,1.770,Apr,0.671,13.194
+Lay (12 h leg) (Outer Moray Firth),lay_leg,mid,24,1.770,May,0.815,5.446
+Lay (12 h leg) (Outer Moray Firth),lay_leg,mid,24,1.770,Jun,0.849,4.247
+Lay (12 h leg) (Outer Moray Firth),lay_leg,mid,24,1.770,Jul,0.917,2.225
+Lay (12 h leg) (Outer Moray Firth),lay_leg,mid,24,1.770,Aug,0.874,3.550
+Lay (12 h leg) (Outer Moray Firth),lay_leg,mid,24,1.770,Sep,0.686,11.713
+Lay (12 h leg) (Outer Moray Firth),lay_leg,mid,24,1.770,Oct,0.470,28.100
+Lay (12 h leg) (Outer Moray Firth),lay_leg,mid,24,1.770,Nov,0.356,50.922
+Lay (12 h leg) (Outer Moray Firth),lay_leg,mid,24,1.770,Dec,0.357,59.294
+Offshore joint (Outer Moray Firth),joint,mid,72,1.470,Jan,0.102,438.230
+Offshore joint (Outer Moray Firth),joint,mid,72,1.470,Feb,0.105,318.571
+Offshore joint (Outer Moray Firth),joint,mid,72,1.470,Mar,0.158,225.509
+Offshore joint (Outer Moray Firth),joint,mid,72,1.470,Apr,0.334,91.190
+Offshore joint (Outer Moray Firth),joint,mid,72,1.470,May,0.500,44.923
+Offshore joint (Outer Moray Firth),joint,mid,72,1.470,Jun,0.583,36.809
+Offshore joint (Outer Moray Firth),joint,mid,72,1.470,Jul,0.681,20.959
+Offshore joint (Outer Moray Firth),joint,mid,72,1.470,Aug,0.555,36.862
+Offshore joint (Outer Moray Firth),joint,mid,72,1.470,Sep,0.334,124.345
+Offshore joint (Outer Moray Firth),joint,mid,72,1.470,Oct,0.114,363.745
+Offshore joint (Outer Moray Firth),joint,mid,72,1.470,Nov,0.085,408.104
+Offshore joint (Outer Moray Firth),joint,mid,72,1.470,Dec,0.076,445.216
+Lay (12 h leg) (Off Rattray Head),lay_leg,south,24,1.770,Jan,0.299,71.542
+Lay (12 h leg) (Off Rattray Head),lay_leg,south,24,1.770,Feb,0.291,60.001
+Lay (12 h leg) (Off Rattray Head),lay_leg,south,24,1.770,Mar,0.433,35.983
+Lay (12 h leg) (Off Rattray Head),lay_leg,south,24,1.770,Apr,0.639,14.989
+Lay (12 h leg) (Off Rattray Head),lay_leg,south,24,1.770,May,0.776,6.918
+Lay (12 h leg) (Off Rattray Head),lay_leg,south,24,1.770,Jun,0.825,4.905
+Lay (12 h leg) (Off Rattray Head),lay_leg,south,24,1.770,Jul,0.890,2.800
+Lay (12 h leg) (Off Rattray Head),lay_leg,south,24,1.770,Aug,0.819,4.721
+Lay (12 h leg) (Off Rattray Head),lay_leg,south,24,1.770,Sep,0.640,20.115
+Lay (12 h leg) (Off Rattray Head),lay_leg,south,24,1.770,Oct,0.371,42.350
+Lay (12 h leg) (Off Rattray Head),lay_leg,south,24,1.770,Nov,0.301,67.542
+Lay (12 h leg) (Off Rattray Head),lay_leg,south,24,1.770,Dec,0.280,80.836
+Pull-in (Off Rattray Head),pull_in,south,48,1.120,Jan,0.044,684.076
+Pull-in (Off Rattray Head),pull_in,south,48,1.120,Feb,0.048,519.055
+Pull-in (Off Rattray Head),pull_in,south,48,1.120,Mar,0.078,346.507
+Pull-in (Off Rattray Head),pull_in,south,48,1.120,Apr,0.166,158.787
+Pull-in (Off Rattray Head),pull_in,south,48,1.120,May,0.291,80.038
+Pull-in (Off Rattray Head),pull_in,south,48,1.120,Jun,0.361,63.846
+Pull-in (Off Rattray Head),pull_in,south,48,1.120,Jul,0.490,41.671
+Pull-in (Off Rattray Head),pull_in,south,48,1.120,Aug,0.359,69.877
+Pull-in (Off Rattray Head),pull_in,south,48,1.120,Sep,0.181,274.148
+Pull-in (Off Rattray Head),pull_in,south,48,1.120,Oct,0.041,823.661
+Pull-in (Off Rattray Head),pull_in,south,48,1.120,Nov,0.037,790.139
+Pull-in (Off Rattray Head),pull_in,south,48,1.120,Dec,0.043,830.155

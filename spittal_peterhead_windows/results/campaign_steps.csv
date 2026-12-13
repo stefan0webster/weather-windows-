@@ -1,0 +1,32 @@
+name,op,site,dur,tr,hs_lim,wind_lim
+"Pull-in, Sinclair's Bay",pull_in,north,24,48,1.12,15.00
+Lay km 0-6,lay_leg,north,12,24,1.77,15.00
+Lay km 6-12,lay_leg,north,12,24,1.77,15.00
+Lay km 12-18,lay_leg,north,12,24,1.77,15.00
+Lay km 18-24,lay_leg,north,12,24,1.77,15.00
+Lay km 24-30,lay_leg,north,12,24,1.77,15.00
+Lay km 30-36,lay_leg,north,12,24,1.77,15.00
+Lay km 36-42,lay_leg,north,12,24,1.77,15.00
+Lay km 42-48,lay_leg,north,12,24,1.77,15.00
+Lay km 48-54,lay_leg,north,12,24,1.77,15.00
+Lay km 54-60,lay_leg,mid,12,24,1.77,15.00
+Lay km 60-66,lay_leg,mid,12,24,1.77,15.00
+Lay km 66-72,lay_leg,mid,12,24,1.77,15.00
+Lay km 72-78,lay_leg,mid,12,24,1.77,15.00
+Lay km 78-83,lay_leg,mid,10,20,1.77,15.00
+Offshore joint,joint,mid,48,72,1.47,15.00
+Lay km 83-89,lay_leg,mid,12,24,1.77,15.00
+Lay km 89-95,lay_leg,mid,12,24,1.77,15.00
+Lay km 95-101,lay_leg,mid,12,24,1.77,15.00
+Lay km 101-107,lay_leg,mid,12,24,1.77,15.00
+Lay km 107-113,lay_leg,mid,12,24,1.77,15.00
+Lay km 113-119,lay_leg,south,12,24,1.77,15.00
+Lay km 119-125,lay_leg,south,12,24,1.77,15.00
+Lay km 125-131,lay_leg,south,12,24,1.77,15.00
+Lay km 131-137,lay_leg,south,12,24,1.77,15.00
+Lay km 137-143,lay_leg,south,12,24,1.77,15.00
+Lay km 143-149,lay_leg,south,12,24,1.77,15.00
+Lay km 149-155,lay_leg,south,12,24,1.77,15.00
+Lay km 155-161,lay_leg,south,12,24,1.77,15.00
+Lay km 161-166,lay_leg,south,10,20,1.77,15.00
+"Pull-in, Rattray Head",pull_in,south,24,48,1.12,15.00
